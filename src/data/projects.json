@@ -136,5 +136,144 @@
     "category": "DevOps",
     "github": "https://github.com/jishnuvardhankancharla2005/Hybrid-Cloud-LLM-Gateway.git",
     "image": "/images/hybrid_cloud_llm_gateway.png"
+  },
+  {
+    "id": "docker-web-server",
+    "title": "Docker Web Server & Cluster Orchestration",
+    "tagline": "Nginx Load-Balanced Self-Healing Stack",
+    "description": "A high-availability, containerized web server cluster featuring automated health probes, dynamic horizontal scaling up to 5+ replicas, least-connection load balancing with Nginx reverse proxy, and multi-tier network isolation.",
+    "tech": [
+      "Docker",
+      "Nginx",
+      "Redis",
+      "PowerShell",
+      "Linux",
+      "DevOps"
+    ],
+    "category": "DevOps",
+    "github": "https://github.com/jishnuvardhankancharla2005/CodeAlpha_Web_Server_Using_Docker",
+    "image": "/images/docker_web_server.png"
+  },
+  {
+    "id": "java-gradle-observability",
+    "title": "Java Microservice with Gradle & Observability",
+    "tagline": "Spring Boot & Full-Stack Telemetry Suite",
+    "description": "An enterprise Java 21 & Spring Boot microservice build pipeline powered by Gradle, integrated with real-time Prometheus TSDB scraping, Grafana dashboards, Micrometer metrics, multi-stage Jenkins CI/CD, and Kubernetes Kustomize manifests.",
+    "tech": [
+      "Java",
+      "Spring Boot",
+      "Gradle",
+      "Docker",
+      "Prometheus",
+      "Grafana",
+      "Jenkins",
+      "Kubernetes"
+    ],
+    "category": "DevOps",
+    "github": "https://github.com/jishnuvardhankancharla2005/CodeAlpha_java_application_by_gradle",
+    "image": "/images/java_gradle_observability.png"
+  },
+  {
+    "id": "jenkins-distributed-remoting",
+    "title": "Jenkins Distributed Remoting Pipeline",
+    "tagline": "Cross-Platform CI/CD Remoting Engine",
+    "description": "An enterprise distributed CI/CD build architecture utilizing Jenkins Configuration as Code (JCasC), cross-platform remoting (Windows JNLP & Linux SSH agents), programmatic Groovy parallel test matrices, and automated SAST security gates.",
+    "tech": [
+      "Jenkins",
+      "Docker",
+      "Groovy",
+      "Linux",
+      "PowerShell",
+      "JCasC",
+      "CI/CD"
+    ],
+    "category": "DevOps",
+    "github": "https://github.com/jishnuvardhankancharla2005/CodeAlpha_Jenkins-Remoting-Project",
+    "image": "/images/jenkins_remoting_pipeline.png"
+  },
+  {
+    "id": "iris-flower-classification",
+    "title": "Iris Flower Species Classifier",
+    "tagline": "Machine Learning Botanical Classification",
+    "description": "A high-precision classification system that categorizes Iris flowers (Setosa, Versicolor, Virginica) using 4 morphological features. Built with Linear-kernel SVM achieving 96.67% cross-validation accuracy with a live interactive web dashboard.",
+    "tech": [
+      "Python",
+      "SVM",
+      "Scikit-Learn",
+      "Streamlit",
+      "Pandas",
+      "Machine Learning"
+    ],
+    "category": "AI/ML",
+    "github": "https://github.com/jishnuvardhankancharla2005/CodSoft_iris_classification_project",
+    "image": "/images/iris_classification.png"
+  },
+  {
+    "id": "movie-rating-prediction",
+    "title": "Movie Rating Prediction Engine",
+    "tagline": "IMDb Box Office & Rating Predictor",
+    "description": "A predictive machine learning engine trained on 15,509 IMDb films to determine pre-release rating success using genre, director, lead actor, and release metrics. Powered by tuned XGBoost (0.847 ROC-AUC) and an interactive 3D Three.js Flask interface.",
+    "tech": [
+      "Python",
+      "XGBoost",
+      "Flask",
+      "Three.js",
+      "Scikit-Learn",
+      "Pandas"
+    ],
+    "category": "AI/ML",
+    "github": "https://github.com/jishnuvardhankancharla2005/CodSoft_movie_rating_prediction",
+    "image": "/images/movie_rating_prediction.png"
+  },
+  {
+    "id": "credit-card-fraud-detection",
+    "title": "Credit Card Fraud Detection Engine",
+    "tagline": "Real-Time Financial Risk Scoring",
+    "description": "An enterprise fraud-detection pipeline trained on 284,807 real anonymized transactions tackling severe class imbalance (0.17% fraud rate). Features balanced Logistic Regression and Random Forest models achieving 0.977 ROC-AUC with an instant client-side scoring console.",
+    "tech": [
+      "Python",
+      "Scikit-Learn",
+      "Logistic Regression",
+      "Random Forest",
+      "JavaScript",
+      "FinTech"
+    ],
+    "category": "Cybersecurity",
+    "github": "https://github.com/jishnuvardhankancharla2005/CodSoft_fraud_detection",
+    "image": "/images/fraud_detection.png"
+  },
+  {
+    "id": "advertising-sales-prediction",
+    "title": "Advertising Sales Prediction Model",
+    "tagline": "Multi-Channel Marketing ROI Forecast",
+    "description": "An econometric sales forecasting engine analyzing TV, radio, and advertising expenditure across 200 campaigns. Utilizes degree-2 Polynomial Regression yielding an R² score of 0.954 with an interactive live forecasting dashboard.",
+    "tech": [
+      "Python",
+      "Scikit-Learn",
+      "Polynomial Regression",
+      "Pandas",
+      "Matplotlib",
+      "Data Science"
+    ],
+    "category": "AI/ML",
+    "github": "https://github.com/jishnuvardhankancharla2005/CodSoft_sales_prediction_app",
+    "image": "/images/sales_prediction.png"
+  },
+  {
+    "id": "titanic-survival-prediction",
+    "title": "Titanic Survival Prediction System",
+    "tagline": "Ensemble Classification & Probability Visualizer",
+    "description": "An end-to-end classification pipeline predicting passenger survival outcomes using demographic and socioeconomic features. Combines Logistic Regression, Random Forest, and XGBoost via StackingClassifier to achieve ~90% accuracy with real-time probability visualization.",
+    "tech": [
+      "Python",
+      "XGBoost",
+      "Random Forest",
+      "Scikit-Learn",
+      "Pandas",
+      "Ensemble Learning"
+    ],
+    "category": "AI/ML",
+    "github": "https://github.com/jishnuvardhankancharla2005/CodSoft_Titanic_Survival_prediction",
+    "image": "/images/titanic_survival.png"
   }
 ]

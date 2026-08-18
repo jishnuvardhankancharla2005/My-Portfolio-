@@ -229,7 +229,7 @@ const Home = () => {
           </div>
           <div className="stats-content">
             <div className="glass-panel highlights-container tilt-card">
-              <AnimatedCounter target={7} suffix="+" label="Active Projects" duration={1500} />
+              <AnimatedCounter target={15} suffix="+" label="Active Projects" duration={1500} />
               <div className="stat-divider"></div>
               <AnimatedCounter target={10} suffix="+" label="Core Tech Toolkits" duration={1800} />
               <div className="stat-divider"></div>
