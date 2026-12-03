@@ -95,7 +95,7 @@ const Navbar = () => {
           </li>
           <li className="nav-resume-li">
             <a
-              href="/Jishnu_Vardhan_Kancharla_Resume_1.pdf"
+              href="/Jishnu_Vardhan_Kancharla_Resume.pdf"
               target="_blank"
               rel="noopener noreferrer"
               className="btn btn-resume btn-nav-resume"

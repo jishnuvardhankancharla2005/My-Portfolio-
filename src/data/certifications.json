@@ -1,0 +1,151 @@
+[
+  {
+    "title": "Career Essentials in Generative AI",
+    "issuer": "Microsoft & LinkedIn",
+    "image": "/images/Career Essentials in Generative AI by Microsoft and LinkedIn/CertificateOfCompletion_Career Essentials in Generative AI by Microsoft and LinkedIn.pdf",
+    "isProfessional": true,
+    "isModal": true,
+    "subCertificates": [
+      {
+        "title": "Career Essentials in Generative AI (Full Program)",
+        "image": "/images/Career Essentials in Generative AI by Microsoft and LinkedIn/CertificateOfCompletion_Career Essentials in Generative AI by Microsoft and LinkedIn.pdf"
+      },
+      {
+        "title": "What Is Generative AI?",
+        "image": "/images/Career Essentials in Generative AI by Microsoft and LinkedIn/CertificateOfCompletion_What Is Generative AI.pdf"
+      },
+      {
+        "title": "Everyday AI Concepts",
+        "image": "/images/Career Essentials in Generative AI by Microsoft and LinkedIn/CertificateOfCompletion_Everyday AI Concepts.pdf"
+      },
+      {
+        "title": "Ethics in the Age of Generative AI",
+        "image": "/images/Career Essentials in Generative AI by Microsoft and LinkedIn/CertificateOfCompletion_Ethics in the Age of Generative AI.pdf"
+      },
+      {
+        "title": "Learning Microsoft 365 Copilot for Work",
+        "image": "/images/Career Essentials in Generative AI by Microsoft and LinkedIn/CertificateOfCompletion_Learning Microsoft 365 Copilot for Work.pdf"
+      },
+      {
+        "title": "Your Top AI Questions Answered",
+        "image": "/images/Career Essentials in Generative AI by Microsoft and LinkedIn/CertificateOfCompletion_Your Top AI Questions Answered AI Literacy for Everyone.pdf"
+      }
+    ]
+  },
+  {
+    "title": "DevOps Professional Certificate",
+    "issuer": "PagerDuty & LinkedIn",
+    "image": "/images/DevOps professional course certificates/CertificateOfCompletion_DevOps Professional Certificate by PagerDuty and LinkedIn.pdf",
+    "isProfessional": true,
+    "isModal": true,
+    "subCertificates": [
+      {
+        "title": "DevOps Professional Certificate (Full Program)",
+        "image": "/images/DevOps professional course certificates/CertificateOfCompletion_DevOps Professional Certificate by PagerDuty and LinkedIn.pdf"
+      },
+      {
+        "title": "DevOps Foundations",
+        "image": "/images/DevOps professional course certificates/CertificateOfCompletion_DevOps Foundations.pdf"
+      },
+      {
+        "title": "Continuous Delivery & CI",
+        "image": "/images/DevOps professional course certificates/CertificateOfCompletion_DevOps Foundations Continuous DeliveryContinuous Integration.pdf"
+      },
+      {
+        "title": "Infrastructure as Code",
+        "image": "/images/DevOps professional course certificates/CertificateOfCompletion_DevOps Foundations Infrastructure as Code.pdf"
+      }
+    ]
+  },
+  {
+    "title": "Cyber Security and Privacy",
+    "issuer": "NPTEL • IIT Madras",
+    "image": "/images/NPTEL_Cyber_Security_and_Privacy.pdf",
+    "isNptel": true,
+    "highlightBadge": "NPTEL Elite + Silver",
+    "highlightSummary": "76% Consolidated • 12-Week IIT Course",
+    "isModal": true
+  },
+  {
+    "title": "Introduction to Industry 4.0 and Industrial Internet of Things",
+    "issuer": "NPTEL • IIT Kharagpur",
+    "image": "/images/NPTEL_Industry_4_0_and_IIoT.pdf",
+    "isNptel": true,
+    "highlightBadge": "NPTEL Elite + Silver",
+    "highlightSummary": "81% Consolidated • 12-Week IIT Course",
+    "isModal": true
+  },
+  {
+    "title": "AWS Educate Introduction to Generative AI",
+    "issuer": "AWS Training and Certification",
+    "link": "https://www.credly.com/badges/13e50406-d1a3-4455-a012-18f69a66d166/linked_in_profile",
+    "image": "https://images.credly.com/images/e50c657a-edd9-4c93-b1cf-2b6634b54abf/linkedin_thumb_blob"
+  },
+  {
+    "title": "Data Analysis Using Python",
+    "issuer": "IBM",
+    "link": "https://www.credly.com/badges/5afe3d0d-82ac-469a-bc81-e8d7ed6e2958/linked_in_profile",
+    "image": "https://images.credly.com/images/f5bb6420-710c-4508-bd1f-df3a9d3fafb0/linkedin_thumb_blob"
+  },
+  {
+    "title": "Gemini for DevOps Engineers",
+    "issuer": "Google Skills",
+    "link": "https://www.skills.google/public_profiles/6ca9fbb7-7747-4739-ba1e-44b36cf813e7/badges/24694857",
+    "image": "https://cdn.qwiklabs.com/AOTX3vSfPS5CkyTtLAOcgNxjZgQ94K4v9D712bLexMU%3D"
+  },
+  {
+    "title": "Claude Code 101",
+    "issuer": "Anthropic",
+    "link": "https://verify.skilljar.com/c/id82p4uvnctq",
+    "image": "https://cdn.sanity.io/images/4zrzovbb/website/c4bd33e7c8e809a2f9a9a5896ee13961e2a738ec-2400x1260.png"
+  },
+  {
+    "title": "Advanced Python: Top Tools for Data Science",
+    "issuer": "LinkedIn Learning",
+    "link": "",
+    "image": "/images/Advanced Python Top Tools for Data Science and Engineering.pdf",
+    "isModal": true
+  },
+  {
+    "title": "Introduction to Data Science",
+    "issuer": "Infosys Springboard",
+    "link": "",
+    "image": "/images/introduction to data science (infosys).pdf",
+    "isModal": true
+  },
+  {
+    "title": "Advanced Testing Practices Using AWS DevOps Tools",
+    "issuer": "AWS Training and Certification",
+    "link": "",
+    "image": "/images/AWS_Advanced_Testing_Practices_DevOps_Tools.pdf",
+    "isModal": true
+  },
+  {
+    "title": "DevOps Virtual Internship",
+    "issuer": "CodeAlpha",
+    "link": "",
+    "image": "/images/CodeAlpha_DevOps_Internship.pdf",
+    "isModal": true
+  },
+  {
+    "title": "Data Science Virtual Internship",
+    "issuer": "CodSoft",
+    "link": "",
+    "image": "/images/CodSoft_Data_Science_Internship.pdf",
+    "isModal": true
+  },
+  {
+    "title": "Data Analytics Internship (AICTE OIB-SIP)",
+    "issuer": "Oasis Infobyte",
+    "link": "",
+    "image": "/images/Oasis_Infobyte_Data_Analytics_Internship.pdf",
+    "isModal": true
+  },
+  {
+    "title": "Cybersecurity Job Simulation",
+    "issuer": "Mastercard & Forage",
+    "link": "",
+    "image": "/images/Mastercard_Forage_Cybersecurity_Job_Simulation.pdf",
+    "isModal": true
+  }
+]

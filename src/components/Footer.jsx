@@ -85,7 +85,7 @@ const Footer = () => {
                 <Mail size={16} />
               </a>
               <a
-                href="/Jishnu_Vardhan_Kancharla_Resume_1.pdf"
+                href="/Jishnu_Vardhan_Kancharla_Resume.pdf"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="footer-social-link footer-resume-link"

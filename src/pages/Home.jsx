@@ -125,7 +125,7 @@ const Home = () => {
                   <ArrowRight size={18} />
                 </a>
                 <a
-                  href="/Jishnu_Vardhan_Kancharla_Resume_1.pdf"
+                  href="/Jishnu_Vardhan_Kancharla_Resume.pdf"
                   target="_blank"
                   rel="noopener noreferrer"
                   className="btn btn-resume"
@@ -229,7 +229,7 @@ const Home = () => {
           </div>
           <div className="stats-content">
             <div className="glass-panel highlights-container tilt-card">
-              <AnimatedCounter target={15} suffix="+" label="Active Projects" duration={1500} />
+              <AnimatedCounter target={25} suffix="+" label="Active Projects" duration={1500} />
               <div className="stat-divider"></div>
               <AnimatedCounter target={10} suffix="+" label="Core Tech Toolkits" duration={1800} />
               <div className="stat-divider"></div>

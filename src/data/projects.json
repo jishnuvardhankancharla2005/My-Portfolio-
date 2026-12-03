@@ -275,5 +275,158 @@
     "category": "AI/ML",
     "github": "https://github.com/jishnuvardhankancharla2005/CodSoft_Titanic_Survival_prediction",
     "image": "/images/titanic_survival.png"
+  },
+  {
+    "id": "oibsip-retail-sales-eda",
+    "title": "Retail Sales Exploratory Data Analysis",
+    "tagline": "POS Transaction & Cohort Analytics BI",
+    "description": "End-to-end exploratory analysis across 1,000 retail POS transactions ($456,000 gross revenue) spanning Beauty, Clothing, and Electronics. Combines seasonal decomposition, 5-tier demographic binning, Pearson correlation matrices, and a zero-server interactive Chart.js BI dashboard.",
+    "tech": [
+      "Python",
+      "Pandas",
+      "Seaborn",
+      "Matplotlib",
+      "Chart.js",
+      "EDA"
+    ],
+    "category": "AI/ML",
+    "github": "https://github.com/jishnuvardhankancharla2005/OIBSIP/tree/main/DataAnalytics_Level1_Task1_EDA%20on%20Retail%20Sales%20Data",
+    "image": "/images/oibsip_retail_sales_eda.jpg"
+  },
+  {
+    "id": "oibsip-customer-segmentation",
+    "title": "Customer Segmentation (RFM & K-Means)",
+    "tagline": "Unsupervised Behavioral Cohort Engine",
+    "description": "Segments 3,130 global e-commerce orders into 4 actionable behavioral personas (Champions, Loyal, At-Risk, and Hibernating) using log-transformed RFM modeling, StandardScaler normalization, and K-Means clustering (Silhouette Score 0.58) with an interactive 3D RFM simulator.",
+    "tech": [
+      "Python",
+      "Scikit-Learn",
+      "K-Means",
+      "RFM Analysis",
+      "Pandas",
+      "Chart.js"
+    ],
+    "category": "AI/ML",
+    "github": "https://github.com/jishnuvardhankancharla2005/OIBSIP/tree/main/DataAnalytics_Level1_Task2_Customer%20Segmentation%20Analysis",
+    "image": "/images/oibsip_customer_segmentation.jpg"
+  },
+  {
+    "id": "oibsip-cafe-data-cleaning",
+    "title": "Cafe Sales Data Cleaning & ETL Pipeline",
+    "tagline": "Algorithmic Imputation & Audit Console",
+    "description": "Repairs a corrupted 10,000-row point-of-sale cafe ledger through deterministic arithmetic reconciliation (Total = Price x Quantity), fuzzy categorical unification, modal unit-price lookups, and IQR outlier isolation—reducing missing token contamination from 18.4% down to 0.0%.",
+    "tech": [
+      "Python",
+      "Pandas",
+      "NumPy",
+      "ETL",
+      "Data Cleaning",
+      "HTML/CSS/JS"
+    ],
+    "category": "AI/ML",
+    "github": "https://github.com/jishnuvardhankancharla2005/OIBSIP/tree/main/DataAnalytics_Level1_Task3_Cleaning%20Data",
+    "image": "/images/oibsip_cafe_data_cleaning.jpg"
+  },
+  {
+    "id": "oibsip-sentiment-analysis",
+    "title": "Amazon Food Reviews Sentiment NLP",
+    "tagline": "TF-IDF Polarity Classifier & Sandbox",
+    "description": "Multi-class NLP sentiment analysis system trained on a balanced 18,000-review subset of the 568,454-record Amazon Fine Food Reviews corpus. Benchmarks Multinomial Naive Bayes against L2-regularized Logistic Regression using unigram/bigram TF-IDF (5K vocabulary, 68.4% 3-class accuracy) with a live client-side predictor.",
+    "tech": [
+      "Python",
+      "NLP",
+      "TF-IDF",
+      "Logistic Regression",
+      "Naive Bayes",
+      "Scikit-Learn"
+    ],
+    "category": "AI/ML",
+    "github": "https://github.com/jishnuvardhankancharla2005/OIBSIP/tree/main/DataAnalytics_Level1_Task4_Sentiment%20Analysis",
+    "image": "/images/oibsip_sentiment_analysis.jpg"
+  },
+  {
+    "id": "oibsip-house-price-prediction",
+    "title": "House Price Prediction (OLS & VIF)",
+    "tagline": "Multivariate Econometric Valuation Model",
+    "description": "Formulates an Ordinary Least Squares (OLS) multivariate regression pipeline to predict residential property prices and quantify amenity impact. Applies Variance Inflation Factor (VIF < 2.4) collinearity screening to achieve R² = 0.671 and MAE $18,420 with an interactive pricing estimator.",
+    "tech": [
+      "Python",
+      "Scikit-Learn",
+      "OLS Regression",
+      "Statsmodels",
+      "Pandas",
+      "Chart.js"
+    ],
+    "category": "AI/ML",
+    "github": "https://github.com/jishnuvardhankancharla2005/OIBSIP/tree/main/DataAnalytics_Level2_Task1_Predicting%20House%20Prices%20with%20Linear%20Regression",
+    "image": "/images/oibsip_house_price_prediction.jpg"
+  },
+  {
+    "id": "oibsip-wine-quality-prediction",
+    "title": "Wine Quality Multi-Class Classifier",
+    "tagline": "In-Browser Surrogate Random Forest",
+    "description": "Predicts sensory quality tiers across 1,599 UCI Vinho Verde wine samples from 11 physicochemical metrics. Benchmarks Random Forest (86.6% accuracy, 0.841 Weighted F1), RBF-kernel SVC, and SGD, paired with a 30-tree JavaScript surrogate forest executing sub-5ms browser inference.",
+    "tech": [
+      "Python",
+      "Random Forest",
+      "SVC",
+      "Scikit-Learn",
+      "JavaScript",
+      "Chart.js"
+    ],
+    "category": "AI/ML",
+    "github": "https://github.com/jishnuvardhankancharla2005/OIBSIP/tree/main/DataAnalytics_Level2_Task2_Wine%20Quality%20Prediction",
+    "image": "/images/oibsip_wine_quality.jpg"
+  },
+  {
+    "id": "oibsip-fraud-detection",
+    "title": "Credit Card Fraud Detection (SMOTE & BI)",
+    "tagline": "Imbalanced Anomaly Scoring Engine",
+    "description": "Detects fraudulent credit card activity across 10,000 ultra-imbalanced transactions (<0.35% fraud rate) using SMOTE resampling on training folds and Balanced Random Forest—achieving 0.998 ROC-AUC, 0.891 PR-AUC, and 87.2% fraud recall with an interactive scoring console.",
+    "tech": [
+      "Python",
+      "SMOTE",
+      "Random Forest",
+      "Scikit-Learn",
+      "FinTech",
+      "Chart.js"
+    ],
+    "category": "Cybersecurity",
+    "github": "https://github.com/jishnuvardhankancharla2005/OIBSIP/tree/main/DataAnalytics_Level2_Task3_%20Fraud%20Detection",
+    "image": "/images/oibsip_fraud_detection.jpg"
+  },
+  {
+    "id": "oibsip-play-store-analysis",
+    "title": "Google Play Store Market Intelligence",
+    "tagline": "Mobile App Ecosystem & Sentiment BI",
+    "description": "Decodes commercial viability, category saturation, and user sentiment across 10,841 Google Play Store apps and 64,295 user reviews. Unifies size/install/pricing schemas and reveals 92.6% free-catalog share and 4.19 median rating in an interactive market intelligence matrix.",
+    "tech": [
+      "Python",
+      "Pandas",
+      "NLP",
+      "Data Wrangling",
+      "Chart.js",
+      "Market Analytics"
+    ],
+    "category": "AI/ML",
+    "github": "https://github.com/jishnuvardhankancharla2005/OIBSIP/tree/main/DataAnalytics_Level2_Task4_Unveiling%20the%20Android%20App%20Market%20(Google%20Play%20Store%20Analysis)",
+    "image": "/images/oibsip_play_store_analysis.jpg"
+  },
+  {
+    "id": "oibsip-autocomplete-autocorrect",
+    "title": "Autocomplete & Autocorrect NLP Engine",
+    "tagline": "Tri-Gram MLE & Levenshtein Edit Distance",
+    "description": "Real-time language modeling and typo correction engine trained on an 11MB Project Gutenberg corpus (1.2M tokens). Combines Laplace-smoothed Trigram MLE next-word prediction, Trie prefix lookup, and Damerau-Levenshtein distance—delivering 94.8% typo recovery in under 3.2ms per keystroke.",
+    "tech": [
+      "Python",
+      "NLP",
+      "N-Gram LM",
+      "Levenshtein",
+      "Trie",
+      "JavaScript"
+    ],
+    "category": "AI/ML",
+    "github": "https://github.com/jishnuvardhankancharla2005/OIBSIP/tree/main/DataAnalytics_Level2_Task5_Autocomplete%20and%20Autocorrect%20Data%20Analytics",
+    "image": "/images/oibsip_autocomplete_autocorrect.jpg"
   }
 ]

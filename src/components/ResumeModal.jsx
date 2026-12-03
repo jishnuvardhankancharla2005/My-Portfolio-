@@ -4,7 +4,7 @@ import { X, Download, ExternalLink, FileText, CheckCircle2 } from 'lucide-react'
 const ResumeModal = ({ isOpen, onClose }) => {
   if (!isOpen) return null;
 
-  const resumeUrl = "/Jishnu_Vardhan_Kancharla_Resume_1.pdf";
+  const resumeUrl = "/Jishnu_Vardhan_Kancharla_Resume.pdf";
 
   return (
     <div className="modal-overlay" onClick={onClose}>
